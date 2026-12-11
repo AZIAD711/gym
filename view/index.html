@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Club Appointment Form</title>
+  <meta name="description" content="Schedule your fitness club training session or consultation online. Pick your preferred date and time in minutes.">
+  <meta name="keywords" content="fitness club appointment, gym booking, personal training schedule, fitness consultation">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/appointment">
+
+  <!-- Open Graph (Social & Chat Previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fitness Club Appointment Form">
+  <meta property="og:description" content="Book your fitness club training session or consultation online.">
+  <meta property="og:url" content="https://example.com/appointment">
+  <meta property="og:image" content="https://example.com/assets/images/cover-image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fitness Club Appointment Form">
+  <meta name="twitter:description" content="Book your fitness club training session or consultation online.">
+  <meta name="twitter:image" content="https://example.com/assets/images/cover-image.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style/index.css">
+  <link rel="icon" href="../assets/icons/zabbatha-logo-dark.png" type="image/x-icon">
+</head>
+<body>
+
+  <main class="container">
+    <form id="appointmentForm" class="appointment-form">
+
+      <!-- HEAD OF FORM -->
+      <section class="cover">
+        <img src="../assets/images/cover-image.jpg"
+             onerror="this.src='https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=80'"
+             alt="Fitness Club Cover" loading="lazy">
+        <div class="cover-overlay"></div>
+      </section>
+
+      <section class="header">
+        <span class="badge">Member Portal</span>
+        <h1>Fitness Club Appointment</h1>
+        <p>Please fill out the form below to schedule your training or consultation session.</p>
+      </section>
+
+      <!-- BODY OF FORM -->
+      <div class="form-body">
+
+        <!-- PERSONAL INFORMATION -->
+        <fieldset class="form-section">
+          <legend>Personal Information</legend>
+
+          <div class="input-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required placeholder="e.g. Alex Mercer">
+          </div>
+
+          <div class="input-row">
+            <div class="input-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="alex@example.com">
+            </div>
+
+            <div class="input-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+1 (555) 000-0000">
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+          </div>
+        </fieldset>
+
+        <!-- SCHEDULE -->
+        <fieldset class="form-section">
+          <legend>Schedule</legend>
+
+          <div class="input-row">
+            <div class="input-group">
+              <label for="appointment-date">Appointment Date</label>
+              <input type="date" id="appointment-date" name="appointment-date" required>
+            </div>
+
+            <div class="input-group">
+              <label for="appointment-time">Appointment Time</label>
+              <input type="time" id="appointment-time" name="appointment-time" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- SUBMIT BUTTON -->
+        <button type="submit" class="submit-btn">Confirm Appointment</button>
+      </div>
+
+    </form>
+  </main>
+
+  <!-- SheetJS Library for generating .xlsx files -->
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.2/package/dist/xlsx.full.min.js"></script>
+  <!-- Your JS file -->
+  <script src="../javascript/index.js"></script>
+
+</body>
+</html>
